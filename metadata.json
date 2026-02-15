@@ -1,0 +1,7 @@
+{
+  "name": "NihonGo N5 - Bengali Guide",
+  "description": "A comprehensive JLPT N5 learning platform for Bengali speakers featuring vocabulary, grammar, kanji, and AI-powered text-to-speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
